@@ -14,3 +14,7 @@ Put images in the relevant assets/images folder. Edit the matching product in js
 
 ## Next versions
 Replace reference imagery with authorized photographs, confirm the maternity zipper and independent button construction, then photograph both operating modes. Add a real enquiry backend/WhatsApp destination only after business contact details are provided. This version does not send or store enquiries. No real 3D mesh is included; the image-sequence viewer is ready for multi-angle photographs. Proposed collection names and illustrative closure placement are editable design choices, not verified stock or construction specifications.
+
+## Version 0.4 — Instagram integration scaffold
+Official profile: https://www.instagram.com/sri.rama_vadhuhu_studio/
+Add individual public post/Reel links to `studioPosts` in `js/instagram.js` and select a category matching `socialCategories`. Embeds load only on click; availability depends on Instagram and public embed permissions. No posts have been verified or imported yet. Original media can be placed in the existing `assets/images/` folders and the new `assets/videos/` folders. Update `js/catalog.js` for product photos. Profile link works independently of embeds. No backend or credentials needed for this static version.
